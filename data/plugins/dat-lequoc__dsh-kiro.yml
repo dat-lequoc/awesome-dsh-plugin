@@ -2,5 +2,5 @@ url: https://github.com/dat-lequoc/dsh-kiro
 name: dat-lequoc/dsh-kiro
 category: model
 description:
-  en: Kiro model provider with Builder ID, Identity Center, Google, GitHub and credential-import sign-in, automatic token and profile refresh, live usage and model discovery, selectable reasoning efforts, and streaming tool calls.
-  zh: Kiro 模型提供商，支持 Builder ID、Identity Center、Google、GitHub 与凭据导入登录、token 和 profile 自动刷新、实时用量与模型发现、推理档位选择及流式工具调用。
+  en: Kiro model provider with Builder ID, Identity Center, Google, GitHub and credential-import sign-in, automatic token and profile refresh, account usage and exact input/output/cache token telemetry, live model discovery, selectable reasoning efforts, and streaming tool calls.
+  zh: Kiro 模型提供商，支持 Builder ID、Identity Center、Google、GitHub 与凭据导入登录、token 和 profile 自动刷新、账户用量与精确的输入/输出/缓存 token 遥测、实时模型发现、推理档位选择及流式工具调用。
